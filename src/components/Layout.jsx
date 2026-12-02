@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import Header from './Header'
 import Footer from './Footer'
+import GitHubCorner from './GitHubCorner'
 import ScrollToTop from './ScrollToTop'
 
 const pageTitles = {
@@ -40,6 +41,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <GitHubCorner />
     </div>
   )
 }
